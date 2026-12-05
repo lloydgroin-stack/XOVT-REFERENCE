@@ -34,6 +34,8 @@ Audiophile mode monitors actual rendering speed and scheduled audio reserve. Whe
 
 ## Getting started
 
+**[Play the live demo](https://lloydgroin-stack.github.io/XOVT-REFERENCE/XOVT-REFERENCE-v0.7.html).** No MOD file needed: choose **Settings → Load synthetic test MOD**, select **Audiophile**, and press **Play**.
+
 1. Download [XOVT-REFERENCE-v0.7.html](XOVT-REFERENCE-v0.7.html) and open it in a modern browser.
 2. Select **Load MODs** and choose one or more local `.mod` files.
 3. Select a playback preset and press **Play**.
